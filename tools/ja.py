@@ -204,7 +204,9 @@ def groups(text):
         if prev and last and last['end'] == t['start'] and latin.fullmatch(t['surface']) and latin.fullmatch(last['surface']):
             join = True  # Wi-Fi
         elif prev and jp and last and JP_RE.search(last['surface']) and last['end'] == t['start']:
-            if last['pos1'] == '接頭辞':
+            if re.fullmatch('[ぁぃぅぇぉゃゅょァィゥェォャュョ]+', t['surface']):
+                join = True  # にゅ, ひゃ: one sound, whatever the analyser says
+            elif last['pos1'] == '接頭辞':
                 join = True
             elif t['pos1'] == '接尾辞':
                 join = True

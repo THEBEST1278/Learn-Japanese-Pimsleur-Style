@@ -75,6 +75,37 @@ def word_timing(text, bounds):
             if cur[2] > 0:
                 prev_end = cur[2]
             cur = None
+    return split_words(text, out)
+
+
+def split_words(text, flat):
+    """A voice piece can run across the end of a course word (のど|がかわき|ました): split such a
+    stretch at each word end inside it, sharing its time by the number of characters."""
+    ends = sorted(ja.word_ends(text))
+    # first join pieces that stop inside a word (timings made before a word was regrouped)
+    joined = []
+    for i in range(0, len(flat), 4):
+        start, stop, end, units = flat[i:i + 4]
+        if joined and joined[-1][2] > 0 and joined[-1][2] not in ends:
+            joined[-1][1], joined[-1][2] = stop, end
+        else:
+            joined.append([start, stop, end, units])
+    flat = [x for j in joined for x in j]
+    out, prev = [], 0
+    for i in range(0, len(flat), 4):
+        start, stop, end, units = flat[i:i + 4]
+        inside = [e for e in ends if prev < e < end] if end > 0 else []
+        if not inside:
+            out += [start, stop, end, syllables(text[prev:end]) if end > 0 else units]
+        else:
+            cuts = [prev] + inside + [end]
+            span = max(1, end - prev)
+            for a, z in zip(cuts, cuts[1:]):
+                s0 = start + round((stop - start) * (a - prev) / span)
+                s1 = start + round((stop - start) * (z - prev) / span)
+                out += [s0, s1, z, syllables(text[a:z])]
+        if end > 0:
+            prev = end
     return out
 
 
