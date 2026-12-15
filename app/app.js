@@ -3536,7 +3536,7 @@
     for (const t of TONE_LIST) et.append(statChip(TONE_LABEL[t], 'et:' + t, toneIcon(t)));
     const pairs = Object.keys(store.items).filter(k => k.startsWith('D:ec:')).map(k => store.items[k]).reduce((a, p) => ({ n: a.n + p.reps, ok: a.ok + p.reps - p.lapses }), { n: 0, ok: 0 });
     const pc = h('span', 'drill-stat' + (pairs.n >= 4 && pairs.ok / pairs.n < 0.6 ? ' weak' : ''));
-    pc.append('Word pairs', h('b', null, pairs.n ? Math.round((pairs.ok / pairs.n) * 100) + '%' : '–'));
+    pc.append('Same sounds', h('b', null, pairs.n ? Math.round((pairs.ok / pairs.n) * 100) + '%' : '–'));
     et.append(pc);
     const es = $('earSoundStats');
     es.textContent = '';
