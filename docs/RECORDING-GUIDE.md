@@ -1,6 +1,6 @@
 # Recording your voice: step by step
 
-Your recordings replace the computer's **man's voice** (Li Ming). Wherever a phrase has your recording,
+Your recordings replace the computer's **man's voice** (Kenji). Wherever a phrase has your recording,
 learners hear you; everywhere else they still hear the computer, so you can record a little at a time.
 
 You need: a phone (or a computer with a microphone), a quiet room, and your GitHub login.
@@ -9,7 +9,7 @@ You need: a phone (or a computer with a microphone), a quiet room, and your GitH
 
 On your phone, open:
 
-**https://thebest1278.github.io/Learn-Mandarin-Chinese-Pimsleur-Style/record.html**
+**https://thebest1278.github.io/Learn-Japanese-Pimsleur-Style/record.html**
 
 - Leave **Voice** on **Man (male forms)**.
 - The first time you tap Record, the browser asks for the microphone: tap **Allow**.
@@ -18,7 +18,7 @@ On your phone, open:
 
 ## 2. Record
 
-For each phrase you see the characters, the pinyin and the meaning.
+For each phrase you see the Japanese, the romaji and the meaning.
 
 1. Tap **● Record**, wait a moment, say the phrase, wait a moment, tap **■ Stop**.
 2. Tap **▶ Play mine** to check it. Not happy? Tap **● Record again**.
@@ -34,8 +34,9 @@ How to sound best:
 - Phone about a hand's width from your mouth, a little to the side so you don't puff into it.
 - **Say it the way you would in real life**, at normal everyday speed. Don't slow down or
   over-pronounce: learners have a slow-speed setting already.
-- **Tones:** clear, but natural. Learners copy your tones, so a word said on its own (a single
-  character like 马) should have its full tone, the third tone dipping and coming back up.
+- **Pitch and length:** natural, in standard (Tokyo) Japanese. Learners copy where your voice rises
+  and falls, and how long you hold each beat: keep long vowels long (おばあさん) and pause on a small
+  っ (切って). Particles like は, へ and を, recorded on their own, are said as in a sentence: wa, e, o.
 - If a phrase sounds unnatural to you, record it the natural way anyway and make a note (see step 5).
 - Some short lines are pieces of longer phrases (meaning says "part of: …"). Say them as they would
   sound at the end of the full phrase.
@@ -52,7 +53,7 @@ each already named correctly.)
 
 ## 4. Upload it to GitHub
 
-1. Open **https://github.com/THEBEST1278/Learn-Mandarin-Chinese-Pimsleur-Style/tree/main/recordings/male**
+1. Open **https://github.com/THEBEST1278/Learn-Japanese-Pimsleur-Style/tree/main/recordings/male**
    and sign in.
 2. Tap **Add file › Upload files** (on a phone, if you don't see it, switch the browser to
    *Desktop site*).
@@ -72,7 +73,7 @@ Each recording is credited to the name in [recordings/credit.txt](../recordings/
 
 ## 5. Fixing phrases
 
-You're also the best person to check the Chinese itself. If something isn't how a Chinese speaker would say it:
+You're also the best person to check the Japanese itself. If something isn't how a Japanese speaker would say it:
 
 - open [app/course.js](../app/course.js) (phrases) or [app/dialogues.js](../app/dialogues.js)
   (conversations) on GitHub, tap the pencil, fix it, and commit; or
