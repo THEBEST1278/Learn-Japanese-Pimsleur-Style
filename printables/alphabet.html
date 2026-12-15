@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kana chart</title>
+  <style>
+    /* A printable chart, made from app/letters.js so it always matches the app. One page per part. */
+    :root { --ink: #121a2b; --muted: #55607a; --line: #d5dcea; --blue: #bc002d; --stone: #264d8c; --paper: #ffffff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 10px; border-bottom: 2px solid var(--blue); padding-bottom: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .cell { border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 8px; text-align: center; break-inside: avoid; }
+    .glyph { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif; font-size: 3rem; line-height: 1.1; font-weight: 700; }
+    .glyph { color: var(--blue); }
+    .katakana .glyph { color: var(--stone); }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    [lang="ja"] { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif; }
+    .name { font-weight: 600; margin-top: 2px; }
+    .sound { color: var(--muted); font-size: .85rem; }
+    .ex { font-size: .85rem; margin-top: 4px; }
+    .ex span[lang] { font-weight: 600; }
+    .tip { color: var(--muted); font-size: .85rem; margin: 6px 0 0; }
+    .print { font: inherit; border: 1px solid var(--blue); color: var(--blue); background: none; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    footer { color: var(--muted); font-size: .8rem; margin-top: 32px; }
+    @media print {
+      main { padding: 0; max-width: none; }
+      .print, .back { display: none; }
+      h2 { break-after: avoid; }
+      section { break-before: page; }
+      section:first-of-type { break-before: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="../">← Back to the app</a></p>
+    <h1>Japanese: hiragana and katakana</h1>
+    <p class="sub">Every kana is one beat, always said the same way: hiragana (in red) for Japanese words and endings, katakana (in blue) for words from other languages. Each with its romaji and a word that has it. <button class="print" onclick="print()">Print</button></p>
+    <div id="chart"></div>
+    <footer>Learn Japanese by Ear · CC BY-SA 4.0</footer>
+  </main>
+  <script src="../app/romaji.js"></script>
+  <script src="../app/lang.js"></script>
+  <script src="../app/letters.js"></script>
+  <script>
+    const parts = [
+      { title: 'Hiragana', keys: /^(vowels|ks|tn|hm|yrw)$/, tip: 'Read across: a i u e o, then ka ki ku ke ko and so on. Three break the pattern: し shi, ち chi, つ tsu, and ふ is fu, said with the lips, not the teeth. を is said o and only joins words (mizu o, water); ん is n, a whole beat of its own.' },
+      { title: 'Two dots and a circle', keys: /^voiced$/, tip: 'Two dots make a sound voiced: か ka → が ga, さ sa → ざ za, た ta → だ da, は ha → ば ba. A circle makes h into p: ぱ pa. じ and ぢ are both ji, ず and づ both zu.' },
+      { title: 'Pairs and the special marks', keys: /^(combo|special)$/, tip: 'A small ゃ ゅ ょ after an i-sound makes one beat: きょ kyo (きよ kiyo is two). A small っ doubles the next sound: a short silent beat (きって kitte). In katakana, ー makes the vowel before it long (コーヒー kōhī); in hiragana a long vowel is written with an extra vowel (おかあさん okāsan, がっこう gakkō).' },
+      { title: 'Katakana', keys: /^kata[12]$/, tip: 'The same sounds as hiragana, written in straighter strokes, for words from other languages and for names. Look-alikes: シ shi and ツ tsu, ソ so and ン n: shi and n have strokes that go up from the bottom, tsu and so come down.' },
+    ];
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const chart = document.getElementById('chart');
+    for (const part of parts) {
+      const sec = el('section');
+      sec.append(el('h2', null, part.title));
+      const grid = el('div', 'grid');
+      for (const g of window.LETTERS.groups.filter(g => part.keys.test(g.key))) {
+        for (const it of g.items) {
+          const c = el('div', 'cell ' + it.kind);
+          const glyph = el('div', 'glyph', it.th); glyph.lang = 'ja';
+          const nm = el('div', 'name', it.kind === 'special' ? it.sound : it.rom);
+          c.append(glyph, nm);
+          if (it.example) {
+            const ex = el('div', 'ex');
+            const he = el('span', null, it.example.th); he.lang = 'ja';
+            ex.append(he, ` ${it.example.rom}, ${it.example.en}`);
+            c.append(ex);
+          }
+          grid.append(c);
+        }
+      }
+      sec.append(grid, el('p', 'tip', part.tip));
+      chart.append(sec);
+    }
+  </script>
+</body>
+</html>
