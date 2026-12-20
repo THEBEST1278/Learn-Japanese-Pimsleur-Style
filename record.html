@@ -10,16 +10,16 @@
   <style>
     :root {
       --bg: #f6f7fa; --surface: #fff; --surface-2: #e9eef8; --text: #121a2b; --muted: #55607a;
-      --border: #d5dcea; --accent: #bc002d; --accent-text: #fff; --ok: #1e7a4c; --rec: #ce1126;
+      --border: #d5dcea; --accent: #bc002d; --accent-text: #ffffff; --ok: #1e7a4c; --rec: #ce1126;
     }
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
         --bg: #0b0f1e; --surface: #141a30; --surface-2: #1c2440; --text: #f1f3fa; --muted: #a6aec6;
-        --border: #2a3352; --accent: #ff5c7a; --accent-text: #1a0006; --ok: #5fd3a0; --rec: #ff4d64;
+        --border: #2a3352; --accent: #ff5c7a; --accent-text: #22050c; --ok: #5fd3a0; --rec: #ff4d64;
       }
     }
     * { box-sizing: border-box; }
-    body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #de2910 0 6%, #ffde00 6% 10%, #de2910 10%); box-shadow: 0 1px 0 var(--border); }
+    body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #ffffff 0 5%, #bc002d 5% 9%, #ffffff 9%); box-shadow: 0 1px 0 var(--border); }
     body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     main { max-width: 560px; margin: 0 auto; padding: 16px 16px 40px; }
     h1 { font-size: 1.3rem; margin: 4px 0 2px; }
