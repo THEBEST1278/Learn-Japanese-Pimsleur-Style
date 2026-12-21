@@ -662,3 +662,9 @@ p > span[lang="sw"] { white-space: nowrap; }
 .tw-kanji { display: block; font-family: var(--hebrew-font); font-size: 1.05rem; color: var(--muted); line-height: 1.2; }
 .tw-xl.pitch { font-size: 3rem; }
 .wc-kana { font-family: var(--hebrew-font); color: var(--muted); font-size: 1.05rem; margin-right: 8px; }
+
+/* ---------- Anki deck note on the Words home ---------- */
+.anki-nudge { display: flex; align-items: flex-start; gap: 8px; margin-top: 12px; padding: 10px 12px 10px 16px; }
+.anki-nudge[hidden] { display: none; }
+.anki-nudge p { margin: 0; flex: 1; }
+.anki-nudge button.link { padding: 2px 6px; min-height: 0; color: var(--muted); text-decoration: none; }
