@@ -16,8 +16,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2d6e222466` | おはよう | ohayō | example in the note for: good morning |  |
 | `1835895617` | こんばんは！ | konbanwa! | good evening |  |
 | `3c39203c48` | はじめまして。 | hajimemashite. | nice to meet you (the first words when you meet) |  |
-| `20b367a62f` | エマです。 | Ema desu. | I'm {Ken/Emma} |  |
-| `b76f99438b` | です | desu | example in the note for: I'm {Ken/Emma} |  |
+| `20b367a62f` | エマです。 | Ema desu. | I'm Emma |  |
+| `b76f99438b` | です | desu | example in the note for: I'm Emma |  |
 | `e4996b3caa` | よろしくお願いします。 | yoroshiku onegaishimasu. | pleased to meet you (please be kind to me) |  |
 | `6e7fee4e53` | お元気ですか？ | ogenki desu ka? | how are you? (are you well?) |  |
 | `288c9e0771` | か | ka | example in the note for: how are you? (are you well?) |  |
@@ -32,7 +32,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `30f2248f32` | じゃあ、また！ | jā, mata! | see you! (friendly) |  |
 | `5c3c786252` | また明日！ | mata ashita! | see you tomorrow |  |
 | `36c28bb331` | おやすみなさい。 | oyasuminasai. | good night (going to bed) |  |
-| `e1512ac8bd` | おはようございます。はじめまして、エマです。 | ohayō gozaimasu. hajimemashite, Ema desu. | conversation: Good morning. Nice to meet you, I'm {Ken/Emma}. |  |
+| `e1512ac8bd` | おはようございます。はじめまして、エマです。 | ohayō gozaimasu. hajimemashite, Ema desu. | conversation: Good morning. Nice to meet you, I'm Emma. |  |
 | `d6b06cc46e` | はじめまして、田中です。よろしくお願いします。 | hajimemashite, Tanaka desu. yoroshiku onegaishimasu. | conversation: Nice to meet you, I'm Tanaka. Pleased to meet you. |  |
 | `d97162cc6b` | はい、また明日！ | hai, mata ashita! | conversation: Yes, see you tomorrow! |  |
 
@@ -363,8 +363,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3e749776c1` | タオルをもう一枚お願いします。 | taoru o mō ichimai onegaishimasu. | one more towel, please |  |
 | `8e598460f9` | 荷物を預けてもいいですか？ | nimotsu o azukete mo ii desu ka? | can I leave my bags? |  |
 | `c744b6bb5d` | 靴を脱いでください。 | kutsu o nuide kudasai. | please take off your shoes |  |
-| `c919ea35fb` | こんにちは。予約しています。エマです。 | konnichiwa. yoyaku shite imasu. Ema desu. | conversation: Hello. I have a reservation. I'm {Ken/Emma}. |  |
-| `0a29001c50` | はい、ケン様ですね。こちらが部屋の鍵です。 | hai, Ken-sama desu ne. kochira ga heya no kagi desu. | conversation: Yes, {>Mr Ken/Ms Emma}. Here is your room key. |  |
+| `c919ea35fb` | こんにちは。予約しています。エマです。 | konnichiwa. yoyaku shite imasu. Ema desu. | conversation: Hello. I have a reservation. I'm Emma. |  |
+| `0a29001c50` | はい、ケン様ですね。こちらが部屋の鍵です。 | hai, Ken-sama desu ne. kochira ga heya no kagi desu. | conversation: Yes, Mr Ken. Here is your room key. |  |
 | `eb7bbc4b8c` | 七時から九時までです。 | shichiji kara kuji made desu. | conversation: From seven to nine. |  |
 | `112da575fb` | こちらです。 | kochira desu. | conversation: Here it is. |  |
 
@@ -374,7 +374,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `8ebfdce379` | お名前は何ですか？ | onamae wa nan desu ka? | what is your name? |  |
 | `ac6bc7de71` | お | o | example in the note for: what is your name? |  |
-| `9c368b6305` | 私の名前はエマです。 | watashi no namae wa Ema desu. | my name is {Ken/Emma} |  |
+| `9c368b6305` | 私の名前はエマです。 | watashi no namae wa Ema desu. | my name is Emma |  |
 | `8bc3f1b1e6` | どこから来ましたか？ | doko kara kimashita ka? | where are you from? |  |
 | `805cdd32e9` | アメリカ人です。 | Amerikajin desu. | I'm American |  |
 | `4912771a42` | 人 | hito | example in the note for: I'm American |  |
@@ -597,7 +597,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f464b2d3bd` | よく聞こえません。 | yoku kikoemasen. | I can't hear you |  |
 | `f1d8012fec` | 携帯の電池が切れました。 | keitai no denchi ga kiremashita. | my phone battery is dead |  |
 | `b4903eb6dc` | 充電してもいいですか？ | jūden shite mo ii desu ka? | can I charge my phone? |  |
-| `15deec71b3` | もしもし、エマです。田中さんはいらっしゃいますか？ | moshimoshi, Ema desu. Tanaka-san wa irasshaimasu ka? | conversation: Hello, this is {Ken/Emma}. Is Mr Tanaka there? |  |
+| `15deec71b3` | もしもし、エマです。田中さんはいらっしゃいますか？ | moshimoshi, Ema desu. Tanaka-san wa irasshaimasu ka? | conversation: Hello, this is Emma. Is Mr Tanaka there? |  |
 | `edeef2e022` | すみません、今いません。 | sumimasen, ima imasen. | conversation: I'm sorry, he isn't here now. |  |
 | `207b18ce97` | 分かりました。また後でかけます。 | wakarimashita. mata ato de kakemasu. | conversation: I see. I'll call back later. |  |
 | `e04e482066` | はい、失礼します。 | hai, shitsurei shimasu. | conversation: Yes, goodbye. |  |
