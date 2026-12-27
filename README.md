@@ -118,6 +118,8 @@ app/letters.js          hiragana and katakana, for the Kana tab
 app/tones.js            the pitch chart, pitch pairs, sound changes and sound pairs
 app/drills.js           sentences for Listen: New sentences, Build, Fill in the blank, Write what you hear
 app/texts.js            short texts to read, with questions (Letters › Read)
+app/write.js             the letters to write by hand (Letters › Write); licences in docs/licenses
+app/trace.js             the pad they are written on, and how it checks them (tools/check_write.js)
 app/etymology.js        how kanji are built, and the word families (Words › Families)
 app/songs.js            the songs
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)
