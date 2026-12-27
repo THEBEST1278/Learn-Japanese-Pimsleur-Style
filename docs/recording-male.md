@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 990 recorded so far.
+For a man: these are the forms a man says. 0 of 1004 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1180,3 +1180,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a2fbf25469` | ワ | wa | name of ワ (letter) |  |
 | `176987c87c` | ワイン | wain | example for ワ: wine |  |
 | `6ad7ee833a` | ン | n | name of ン (letter) |  |
+
+## Short texts
+
+| File name | Japanese | Romaji | Meaning | Recorded |
+|---|---|---|---|---|
+| `44f4dc039b` | 営業中 | eigyōchū | Signs in town: Open |  |
+| `0ff51c27c1` | 今日は休みです | kyō wa yasumi desu | Signs in town: Closed today |  |
+| `dd877ebcea` | 出口 | deguchi | Signs in town: Exit |  |
+| `8c145668ac` | こんにちは！遅れてすみません。 | konnichiwa! okurete sumimasen. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `25a18e2ab6` | 雨がたくさん降っています。 | ame ga takusan futte imasu. | A friend who's late: It's raining a lot. |  |
+| `f00775b800` | 今、バスです。 | ima, basu desu. | A friend who's late: I'm on the bus. |  |
+| `19cd428134` | 十分後にカフェに着きます。 | juppungo ni kafe ni tsukimasu. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `393bd9d432` | とてもおなかがすきました！また後で！ | totemo onaka ga sukimashita! mata ato de! | A friend who's late: I'm very hungry! See you soon! |  |
+| `d68b909b44` | ある日、花さんは市場に行きました。 | aru hi, hanasan wa shijō ni ikimashita. | The lost wallet: One day Hana went to the market. |  |
+| `92efc94a5b` | 突然、「私の財布はどこ？」と言いました。 | totsuzen, "watashi no saifu wa doko?" to iimashita. | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `9db029c7c6` | とても心配でした。 | totemo shinpai deshita. | The lost wallet: She was very worried. |  |
+| `85db9d3c3d` | 男の人が「これはあなたの財布ですか？」と言いました。 | otoko no hito ga "kore wa anata no saifu desu ka?" to iimashita. | The lost wallet: A man said: “Is this your wallet?” |  |
+| `55dbfcc166` | 「はい！ありがとうございます！」と花さんは言いました。 | "hai! arigatō gozaimasu!" to hanasan wa iimashita. | The lost wallet: “Yes! Thank you!” said Hana. |  |
+| `53184a0663` | 最後に、花さんはうれしかったです。「神様に感謝します！」 | saigo ni, hanasan wa ureshikatta desu. "kamisama ni kansha shimasu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

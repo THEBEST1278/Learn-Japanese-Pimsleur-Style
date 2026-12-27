@@ -117,6 +117,7 @@ app/lexicon.js          the meaning of each word, for the word card
 app/letters.js          hiragana and katakana, for the Kana tab
 app/tones.js            the pitch chart, pitch pairs, sound changes and sound pairs
 app/drills.js           sentences for Listen: New sentences, Build, Fill in the blank, Write what you hear
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        how kanji are built, and the word families (Words › Families)
 app/songs.js            the songs
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)

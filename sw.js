@@ -1,7 +1,7 @@
 // Service worker: makes the app work offline.
 //   App files: network first (so updates arrive), falling back to the cached copy.
 //   Audio: cache first. The page's "Download for offline" button fills AUDIO_CACHE in bulk.
-const SHELL_CACHE = 'learn-japanese-shell-v14';
+const SHELL_CACHE = 'learn-japanese-shell-v15';
 const AUDIO_CACHE = 'learn-japanese-audio-v1';
 const SHELL = [
   './',
@@ -23,6 +23,7 @@ const SHELL = [
   'app/lexicon.js',
   'app/tones.js',
   'app/drills.js',
+  'app/texts.js',
   'app/vendor/qrcode.min.js',
   'app/icons/icon-192.png',
   'app/icons/icon-512.png',
